@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <record id="seq_hr_equipment_issue" model="ir.sequence">
+        <field name="name">Equipment Issue Act</field>
+        <field name="code">hr.equipment.issue</field>
+        <field name="prefix">ACT/%(year)s/</field>
+        <field name="padding">4</field>
+        <field name="company_id" eval="False"/>
+    </record>
+</odoo>

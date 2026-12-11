@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <template id="report_equipment_issue_act_document">
+        <t t-call="web.external_layout">
+            <t t-set="employee" t-value="o.employee_id"/>
+            <t t-set="equipment" t-value="o.equipment_id"/>
+            <div class="page">
+                <h2 class="text-center mb-1">
+                    Equipment Issue Act No. <span t-field="o.name"/>
+                </h2>
+                <p class="text-center text-muted mb-4">
+                    dated <span t-field="o.date_issue"/>
+                </p>
+
+                <p>
+                    <strong t-field="o.company_id.name"/> issues, and the employee
+                    <strong t-field="employee.name"/> receives for use in their work,
+                    the fixed asset listed below.
+                </p>
+
+                <div class="row mt-3 mb-3">
+                    <div class="col-6">
+                        <strong>Employee</strong>
+                        <div t-field="employee.name"/>
+                        <div t-if="employee.job_title" t-field="employee.job_title"/>
+                        <div t-if="o.department_id" t-field="o.department_id.name"/>
+                    </div>
+                    <div class="col-6">
+                        <strong>Issued by</strong>
+                        <div t-field="o.user_id.name"/>
+                        <div>Issue date: <span t-field="o.date_issue"/></div>
+                        <div t-if="o.date_return">Return date: <span t-field="o.date_return"/></div>
+                    </div>
+                </div>
+
+                <table class="table table-sm table-bordered">
+                    <thead>
+                        <tr>
+                            <th class="text-center">#</th>
+                            <th>Equipment</th>
+                            <th>Category</th>
+                            <th>Model</th>
+                            <th>Serial Number</th>
+                            <th class="text-center">Qty</th>
+                            <th class="text-end">Cost</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td class="text-center">1</td>
+                            <td><span t-field="equipment.name"/></td>
+                            <td><span t-field="equipment.category_id.name"/></td>
+                            <td><span t-field="equipment.model"/></td>
+                            <td><span t-field="equipment.serial_no"/></td>
+                            <td class="text-center">1</td>
+                            <td class="text-end">
+                                <span t-field="equipment.cost"
+                                      t-options="{'widget': 'monetary', 'display_currency': o.company_id.currency_id}"/>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+
+                <div t-if="o.note and not is_html_empty(o.note)" class="mt-3">
+                    <strong>Notes</strong>
+                    <div t-field="o.note"/>
+                </div>
+
+                <p class="mt-3">
+                    The employee is responsible for keeping the equipment in good condition
+                    and returns it to the company on request or when leaving.
+                </p>
+
+                <div class="row mt-5" style="page-break-inside: avoid;">
+                    <div class="col-6">
+                        <strong>Issued by:</strong>
+                        <div class="mt-5 border-top border-dark pt-1">
+                            <span t-field="o.user_id.name"/>
+                        </div>
+                    </div>
+                    <div class="col-6">
+                        <strong>Received by:</strong>
+                        <div class="mt-5 border-top border-dark pt-1">
+                            <span t-field="employee.name"/>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </t>
+    </template>
+
+    <template id="report_equipment_issue_act">
+        <t t-call="web.html_container">
+            <t t-foreach="docs" t-as="o">
+                <t t-call="hr_equipment_issue.report_equipment_issue_act_document"/>
+            </t>
+        </t>
+    </template>
+</odoo>

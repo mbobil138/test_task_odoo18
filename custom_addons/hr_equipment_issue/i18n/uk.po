@@ -1,0 +1,591 @@
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Odoo Server 18.0\n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2026-12-11 20:06+0000\n"
+"PO-Revision-Date: 2026-12-11 20:06+0000\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: uk\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: \n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+#. module: hr_equipment_issue
+#. odoo-python
+#: code:addons/hr_equipment_issue/models/hr_equipment_issue.py:0
+msgid ""
+"%(equipment)s is already issued to %(employee)s (%(ref)s). Return it before "
+"issuing it again."
+msgstr ""
+"%(equipment)s вже видано працівнику %(employee)s (%(ref)s). Поверніть його, "
+"перш ніж видавати знову."
+
+#. module: hr_equipment_issue
+#: model:ir.actions.report,print_report_name:hr_equipment_issue.action_report_equipment_issue_act
+msgid ""
+"'Equipment Issue Act - %s - %s' % (object.name, object.employee_id.name)"
+msgstr "'Акт видачі ОЗ - %s - %s' % (object.name, object.employee_id.name)"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "<strong>Employee</strong>"
+msgstr "<strong>Працівник</strong>"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "<strong>Issued by:</strong>"
+msgstr "<strong>Видав:</strong>"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "<strong>Issued by</strong>"
+msgstr "<strong>Видав</strong>"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "<strong>Notes</strong>"
+msgstr "<strong>Примітки</strong>"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "<strong>Received by:</strong>"
+msgstr "<strong>Отримав:</strong>"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__message_needaction
+msgid "Action Needed"
+msgstr "Необхідна дія"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__activity_ids
+msgid "Activities"
+msgstr "Дії"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__activity_exception_decoration
+msgid "Activity Exception Decoration"
+msgstr "Оформлення виключення дії"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__activity_state
+msgid "Activity State"
+msgstr "Статус дії"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__activity_type_icon
+msgid "Activity Type Icon"
+msgstr "Іконка типу дії"
+
+#. module: hr_equipment_issue
+#: model:ir.ui.menu,name:hr_equipment_issue.menu_fixed_assets_categories
+msgid "Asset Categories"
+msgstr "Категорії ОЗ"
+
+#. module: hr_equipment_issue
+#: model:ir.ui.menu,name:hr_equipment_issue.menu_fixed_assets_equipment
+msgid "Assets"
+msgstr "Картки ОЗ"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__message_attachment_count
+msgid "Attachment Count"
+msgstr "Підрахунок прикріплення"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "Category"
+msgstr "Категорія"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__company_id
+msgid "Company"
+msgstr "Компанія"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_form
+msgid "Condition, accessories, comments..."
+msgstr "Стан, комплектація, коментарі..."
+
+#. module: hr_equipment_issue
+#: model:ir.ui.menu,name:hr_equipment_issue.menu_fixed_assets_config
+msgid "Configuration"
+msgstr "Налаштування"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "Cost"
+msgstr "Вартість"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__create_uid
+msgid "Created by"
+msgstr "Створив"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__create_date
+msgid "Created on"
+msgstr "Створено"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_maintenance_equipment__current_issue_id
+msgid "Current Issue"
+msgstr "Поточна видача"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_form
+msgid "Dates"
+msgstr "Дати"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,help:hr_equipment_issue.field_hr_equipment_issue__days_in_use
+msgid ""
+"Days from the issue date to the return date, or to today while the equipment"
+" is issued."
+msgstr ""
+"Кількість днів від дати видачі до дати повернення, або до сьогодні, поки ОЗ "
+"видано."
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__days_in_use
+msgid "Days in Use"
+msgstr "Днів у користуванні"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__department_id
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_search
+msgid "Department"
+msgstr "Відділ"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__display_name
+msgid "Display Name"
+msgstr "Назва для відображення"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields.selection,name:hr_equipment_issue.selection__hr_equipment_issue__state__draft
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_search
+msgid "Draft"
+msgstr "Чернетка"
+
+#. module: hr_equipment_issue
+#: model:ir.model,name:hr_equipment_issue.model_hr_employee
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__employee_id
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_form
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_search
+msgid "Employee"
+msgstr "Працівник"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__equipment_id
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_form
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_search
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "Equipment"
+msgstr "Основний засіб"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__category_id
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_search
+msgid "Equipment Category"
+msgstr "Категорія ОЗ"
+
+#. module: hr_equipment_issue
+#: model:ir.model,name:hr_equipment_issue.model_hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_form
+msgid "Equipment Issue"
+msgstr "Видача ОЗ"
+
+#. module: hr_equipment_issue
+#: model:ir.actions.report,name:hr_equipment_issue.action_report_equipment_issue_act
+msgid "Equipment Issue Act"
+msgstr "Акт видачі ОЗ"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "Equipment Issue Act No."
+msgstr "Акт видачі ОЗ №"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_employee__equipment_issue_count
+msgid "Equipment Issue Count"
+msgstr "Кількість видач ОЗ"
+
+#. module: hr_equipment_issue
+#: model:ir.actions.act_window,name:hr_equipment_issue.action_hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_employee__equipment_issue_ids
+#: model:ir.ui.menu,name:hr_equipment_issue.menu_maintenance_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_employee_view_form_inherit_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_list
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_search
+msgid "Equipment Issues"
+msgstr "Видачі ОЗ"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.actions.act_window,help:hr_equipment_issue.action_hr_equipment_issue
+msgid ""
+"Every issue is kept in the history: who held the equipment, from when, and "
+"for how many days."
+msgstr ""
+"Кожна видача зберігається в історії: у кого був ОЗ, з якої дати і скільки "
+"днів."
+
+#. module: hr_equipment_issue
+#: model:ir.ui.menu,name:hr_equipment_issue.menu_fixed_assets_root
+msgid "Fixed Assets"
+msgstr "Основні засоби"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__message_follower_ids
+msgid "Followers"
+msgstr "Підписники"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__message_partner_ids
+msgid "Followers (Partners)"
+msgstr "Підписники (Партнери)"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,help:hr_equipment_issue.field_hr_equipment_issue__activity_type_icon
+msgid "Font awesome icon e.g. fa-tasks"
+msgstr "Іконка з чудовим шрифтом, напр. fa-tasks"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__has_message
+msgid "Has Message"
+msgstr "Є повідомлення"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__id
+msgid "ID"
+msgstr "ID"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__activity_exception_icon
+msgid "Icon"
+msgstr "Значок"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,help:hr_equipment_issue.field_hr_equipment_issue__activity_exception_icon
+msgid "Icon to indicate an exception activity."
+msgstr "Іконка для визначення виключення дії."
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,help:hr_equipment_issue.field_hr_equipment_issue__message_needaction
+msgid "If checked, new messages require your attention."
+msgstr "Якщо позначено, то нові повідомлення будуть потребувати вашої уваги."
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,help:hr_equipment_issue.field_hr_equipment_issue__message_has_error
+#: model:ir.model.fields,help:hr_equipment_issue.field_hr_equipment_issue__message_has_sms_error
+msgid "If checked, some messages have a delivery error."
+msgstr "Якщо позначено, деякі повідомлення мають помилку доставки."
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__message_is_follower
+msgid "Is Follower"
+msgstr "Стежить"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_form
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_kanban
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.maintenance_equipment_view_form_inherit_issue
+msgid "Issue"
+msgstr "Видати"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__date_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_search
+msgid "Issue Date"
+msgstr "Дата видачі"
+
+#. module: hr_equipment_issue
+#. odoo-python
+#: code:addons/hr_equipment_issue/models/maintenance_equipment.py:0
+msgid "Issue Equipment"
+msgstr "Видати ОЗ"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_maintenance_equipment__issue_ids
+msgid "Issue History"
+msgstr "Історія видачі"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.actions.act_window,help:hr_equipment_issue.action_hr_equipment_issue
+msgid "Issue a piece of equipment to an employee"
+msgstr "Видайте основний засіб працівнику"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "Issue date:"
+msgstr "Дата видачі:"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields.selection,name:hr_equipment_issue.selection__hr_equipment_issue__state__issued
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_search
+msgid "Issued"
+msgstr "Видано"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__user_id
+msgid "Issued By"
+msgstr "Видав"
+
+#. module: hr_equipment_issue
+#. odoo-python
+#: code:addons/hr_equipment_issue/models/hr_equipment_issue.py:0
+msgid "Issued to %(employee)s (%(ref)s)."
+msgstr "Видано працівнику %(employee)s (%(ref)s)."
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_maintenance_equipment__issue_count
+#: model:ir.ui.menu,name:hr_equipment_issue.menu_hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.maintenance_equipment_view_form_inherit_issue
+msgid "Issues"
+msgstr "Видачі"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__write_uid
+msgid "Last Updated by"
+msgstr "Востаннє оновив"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__write_date
+msgid "Last Updated on"
+msgstr "Останнє оновлення"
+
+#. module: hr_equipment_issue
+#: model:ir.model,name:hr_equipment_issue.model_maintenance_equipment
+msgid "Maintenance Equipment"
+msgstr "Обладнання"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__message_has_error
+msgid "Message Delivery error"
+msgstr "Помилка доставлення повідомлення"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__message_ids
+msgid "Messages"
+msgstr "Повідомлення"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__equipment_model
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "Model"
+msgstr "Модель"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__my_activity_date_deadline
+msgid "My Activity Deadline"
+msgstr "Дедлайн моєї дії"
+
+#. module: hr_equipment_issue
+#. odoo-python
+#: code:addons/hr_equipment_issue/models/hr_equipment_issue.py:0
+msgid "New"
+msgstr "Новий"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__activity_date_deadline
+msgid "Next Activity Deadline"
+msgstr "Дедлайн наступної дії"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__activity_summary
+msgid "Next Activity Summary"
+msgstr "Підсумок наступної дії"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__activity_type_id
+msgid "Next Activity Type"
+msgstr "Тип наступної дії"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__note
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_form
+msgid "Notes"
+msgstr "Примітки"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__message_needaction_counter
+msgid "Number of Actions"
+msgstr "Кількість дій"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__message_has_error_counter
+msgid "Number of errors"
+msgstr "Кількість помилок"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,help:hr_equipment_issue.field_hr_equipment_issue__message_needaction_counter
+msgid "Number of messages requiring action"
+msgstr "Кількість повідомлень, які вимагають дії"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,help:hr_equipment_issue.field_hr_equipment_issue__message_has_error_counter
+msgid "Number of messages with delivery error"
+msgstr "Кількість повідомлень з помилковою дставкою"
+
+#. module: hr_equipment_issue
+#. odoo-python
+#: code:addons/hr_equipment_issue/models/hr_equipment_issue.py:0
+msgid "Only draft issues can be issued (%s)."
+msgstr "Видати можна лише чернетку (%s)."
+
+#. module: hr_equipment_issue
+#. odoo-python
+#: code:addons/hr_equipment_issue/models/hr_equipment_issue.py:0
+msgid "Only issued equipment can be returned (%s)."
+msgstr "Повернути можна лише видане обладнання (%s)."
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_form
+msgid "Print Act"
+msgstr "Друк акта"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "Qty"
+msgstr "К-сть"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__name
+msgid "Reference"
+msgstr "Номер"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__activity_user_id
+msgid "Responsible User"
+msgstr "Відповідальний користувач"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_form
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_kanban
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.maintenance_equipment_view_form_inherit_issue
+msgid "Return"
+msgstr "Повернути"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__date_return
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_search
+msgid "Return Date"
+msgstr "Дата повернення"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "Return date:"
+msgstr "Дата повернення:"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_form
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.maintenance_equipment_view_form_inherit_issue
+msgid "Return this equipment to stock?"
+msgstr "Повернути цей ОЗ на склад?"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields.selection,name:hr_equipment_issue.selection__hr_equipment_issue__state__returned
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_form
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_search
+msgid "Returned"
+msgstr "Повернуто"
+
+#. module: hr_equipment_issue
+#. odoo-python
+#: code:addons/hr_equipment_issue/models/hr_equipment_issue.py:0
+msgid "Returned by %(employee)s (%(ref)s)."
+msgstr "Повернуто працівником %(employee)s (%(ref)s)."
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__message_has_sms_error
+msgid "SMS Delivery error"
+msgstr "Помилка доставки SMS"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__serial_no
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "Serial Number"
+msgstr "Серійний номер"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__state
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_search
+msgid "Status"
+msgstr "Статус"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,help:hr_equipment_issue.field_hr_equipment_issue__activity_state
+msgid ""
+"Status based on activities\n"
+"Overdue: Due date is already passed\n"
+"Today: Activity date is today\n"
+"Planned: Future activities."
+msgstr ""
+"Етап заснований на діях\n"
+"Протерміновано: термін виконання вже минув\n"
+"Сьогодні: дата дії сьогодні\n"
+"Заплановано: майбутні дії."
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid ""
+"The employee is responsible for keeping the equipment in good condition\n"
+"                    and returns it to the company on request or when leaving."
+msgstr ""
+"Працівник відповідає за збереження ОЗ у належному стані\n"
+"                    та повертає його компанії на вимогу або при звільненні."
+
+#. module: hr_equipment_issue
+#: model:ir.model.constraint,message:hr_equipment_issue.constraint_hr_equipment_issue_date_return_after_issue
+msgid "The return date cannot be earlier than the issue date."
+msgstr "Дата повернення не може бути раніше дати видачі."
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,help:hr_equipment_issue.field_hr_equipment_issue__activity_exception_decoration
+msgid "Type of the exception activity on record."
+msgstr "Тип дії виключення на записі."
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,field_description:hr_equipment_issue.field_hr_equipment_issue__website_message_ids
+msgid "Website Messages"
+msgstr "Повідомлення з веб-сайту"
+
+#. module: hr_equipment_issue
+#: model:ir.model.fields,help:hr_equipment_issue.field_hr_equipment_issue__website_message_ids
+msgid "Website communication history"
+msgstr "Історія бесіди на сайті"
+
+#. module: hr_equipment_issue
+#. odoo-python
+#: code:addons/hr_equipment_issue/models/hr_equipment_issue.py:0
+msgid ""
+"You cannot delete an issue while the equipment is still issued. Return it "
+"first."
+msgstr ""
+"Не можна видалити видачу, поки ОЗ не повернуто. Спершу поверніть його."
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.hr_equipment_issue_view_kanban
+msgid "d."
+msgstr "дн."
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "dated"
+msgstr "від"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid "issues, and the employee"
+msgstr "видає, а працівник"
+
+#. module: hr_equipment_issue
+#: model_terms:ir.ui.view,arch_db:hr_equipment_issue.report_equipment_issue_act_document
+msgid ""
+"receives for use in their work,\n"
+"                    the fixed asset listed below."
+msgstr ""
+"отримує для використання в роботі\n"
+"                    основний засіб, зазначений нижче."

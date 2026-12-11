@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="maintenance_equipment_view_form_inherit_issue" model="ir.ui.view">
+        <field name="name">maintenance.equipment.view.form.inherit.issue</field>
+        <field name="model">maintenance.equipment</field>
+        <field name="inherit_id" ref="hr_maintenance.maintenance_equipment_view_form_inherit_hr"/>
+        <field name="arch" type="xml">
+            <xpath expr="//sheet" position="before">
+                <header>
+                    <field name="current_issue_id" invisible="1"/>
+                    <button name="action_new_issue" type="object" string="Issue"
+                            class="btn-primary" invisible="current_issue_id"
+                            groups="maintenance.group_equipment_manager"/>
+                    <button name="action_return_current_issue" type="object" string="Return"
+                            class="btn-primary" invisible="not current_issue_id"
+                            groups="maintenance.group_equipment_manager"
+                            confirm="Return this equipment to stock?"/>
+                </header>
+            </xpath>
+            <div name="button_box" position="inside">
+                <button name="action_view_issues" type="object" class="oe_stat_button" icon="fa-history">
+                    <field name="issue_count" string="Issues" widget="statinfo"/>
+                </button>
+            </div>
+            <!-- While the equipment is issued, the assignment is driven by the issue record. -->
+            <field name="equipment_assign_to" position="attributes">
+                <attribute name="readonly">current_issue_id</attribute>
+            </field>
+            <field name="employee_id" position="attributes">
+                <attribute name="readonly">current_issue_id</attribute>
+            </field>
+            <field name="department_id" position="attributes">
+                <attribute name="readonly">current_issue_id</attribute>
+            </field>
+            <field name="assign_date" position="attributes">
+                <attribute name="readonly">current_issue_id</attribute>
+            </field>
+        </field>
+    </record>
+</odoo>

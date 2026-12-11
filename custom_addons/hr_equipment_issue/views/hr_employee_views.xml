@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+    <record id="hr_employee_view_form_inherit_issue" model="ir.ui.view">
+        <field name="name">hr.employee.view.form.inherit.equipment.issue</field>
+        <field name="model">hr.employee</field>
+        <field name="inherit_id" ref="hr.view_employee_form"/>
+        <field name="priority" eval="60"/>
+        <field name="arch" type="xml">
+            <div name="button_box" position="inside">
+                <button name="%(hr_equipment_issue.action_hr_equipment_issue)d"
+                        type="action"
+                        class="oe_stat_button"
+                        icon="fa-history"
+                        groups="maintenance.group_equipment_manager"
+                        context="{'search_default_employee_id': id, 'default_employee_id': id, 'search_default_groupby_equipment': 1}">
+                    <field name="equipment_issue_count" string="Equipment Issues" widget="statinfo"/>
+                </button>
+            </div>
+        </field>
+    </record>
+</odoo>

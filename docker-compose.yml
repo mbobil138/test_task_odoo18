@@ -19,7 +19,7 @@ services:
       USER: odoo
       PASSWORD: odoo
     volumes:
-      - ./addons:/mnt/extra-addons
+      - ./custom_addons:/mnt/extra-addons
       - ./config/odoo.conf:/etc/odoo/odoo.conf
       - odoo-data:/var/lib/odoo
     command: ["odoo", "--dev=reload,xml"]

@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo noupdate="1">
+    <!-- Returned: Acer laptop held by one employee, then handed back. -->
+    <record id="demo_issue_laptop_returned" model="hr.equipment.issue">
+        <field name="equipment_id" ref="maintenance.equipment_computer3"/>
+        <field name="employee_id" ref="hr.employee_qdp"/>
+        <field name="user_id" ref="base.user_admin"/>
+        <field name="date_issue" eval="(DateTime.today() - relativedelta(days=120)).strftime('%Y-%m-%d')"/>
+    </record>
+    <function model="hr.equipment.issue" name="action_issue" eval="[[ref('demo_issue_laptop_returned')]]"/>
+    <record id="demo_issue_laptop_returned" model="hr.equipment.issue">
+        <field name="date_return" eval="(DateTime.today() - relativedelta(days=30)).strftime('%Y-%m-%d')"/>
+    </record>
+    <function model="hr.equipment.issue" name="action_return" eval="[[ref('demo_issue_laptop_returned')]]"/>
+
+    <!-- The same laptop, now issued to another employee. -->
+    <record id="demo_issue_laptop_current" model="hr.equipment.issue">
+        <field name="equipment_id" ref="maintenance.equipment_computer3"/>
+        <field name="employee_id" ref="hr.employee_al"/>
+        <field name="user_id" ref="base.user_admin"/>
+        <field name="date_issue" eval="(DateTime.today() - relativedelta(days=20)).strftime('%Y-%m-%d')"/>
+    </record>
+    <function model="hr.equipment.issue" name="action_issue" eval="[[ref('demo_issue_laptop_current')]]"/>
+
+    <record id="demo_issue_monitor" model="hr.equipment.issue">
+        <field name="equipment_id" ref="maintenance.equipment_monitor1"/>
+        <field name="employee_id" ref="hr.employee_qdp"/>
+        <field name="user_id" ref="base.user_admin"/>
+        <field name="date_issue" eval="(DateTime.today() - relativedelta(days=45)).strftime('%Y-%m-%d')"/>
+    </record>
+    <function model="hr.equipment.issue" name="action_issue" eval="[[ref('demo_issue_monitor')]]"/>
+
+    <!-- Prepared, not issued yet. -->
+    <record id="demo_issue_printer_draft" model="hr.equipment.issue">
+        <field name="equipment_id" ref="maintenance.equipment_printer1"/>
+        <field name="employee_id" ref="hr.employee_ngh"/>
+        <field name="user_id" ref="base.user_admin"/>
+    </record>
+</odoo>
