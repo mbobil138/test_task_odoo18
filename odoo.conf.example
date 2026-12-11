@@ -1,0 +1,10 @@
+[options]
+; Local (non-Docker) config. Copy to odoo.conf and fill in your Postgres credentials.
+addons_path = .odoo/addons,.odoo/odoo/addons,addons
+data_dir = filestore
+admin_passwd = admin
+db_host = localhost
+db_port = 5432
+db_user = odoo
+db_password = odoo
+http_port = 8069

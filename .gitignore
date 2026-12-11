@@ -1,0 +1,17 @@
+# Local Odoo runtime (not part of the repo)
+/.odoo/
+/.venv/
+/odoo.conf
+/filestore/
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Editors / OS
+.idea/
+.vscode/
+.DS_Store
+.env
